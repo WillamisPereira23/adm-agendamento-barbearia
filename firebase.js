@@ -297,7 +297,7 @@ export function showTab(tab) {
 
 /* ========= Auth Gate (login Firebase) ========= */
 // ⚠️ Deve ser o MESMO e-mail das regras do Firestore/Storage (ver regras.md)
-const ALLOWED_EMAIL = "SEU_EMAIL_ADMIN@exemplo.com";
+const ALLOWED_EMAIL = "willamis.dev@gmail.com";
 
 function isAllowedEmail(email) {
   if (!ALLOWED_EMAIL || ALLOWED_EMAIL.startsWith("SEU_EMAIL")) return true; // ainda não configurado

@@ -7,7 +7,7 @@ service cloud.firestore {
 
     function isAdmin() {
       return request.auth != null
-        && request.auth.token.email.lower() == "SEU_EMAIL_ADMIN@exemplo.com";
+        && request.auth.token.email.lower() == "willamis.dev@gmail.com";
     }
 
     function isYmd(s) {
@@ -82,7 +82,7 @@ service firebase.storage {
     match /{allPaths=**} {
       allow read: if true;
       allow write: if request.auth != null
-        && request.auth.token.email.lower() == "SEU_EMAIL_ADMIN@exemplo.com";
+        && request.auth.token.email.lower() == "willamis.dev@gmail.com";
     }
   }
 }
